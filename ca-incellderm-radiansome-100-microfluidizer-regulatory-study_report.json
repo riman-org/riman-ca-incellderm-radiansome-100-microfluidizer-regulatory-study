@@ -852,5 +852,9 @@
       ],
       "conclusion": "L'étude RIMAN RESEARCH confirme que l'Ampoule INCELLDERM Radiansome 100 Microfluidizer possède un attrait sensoriel et technologique fort sur le marché canadien, comme en témoignent les scores élevés pour la texture et la reconnaissance Microfluidizer. Cependant, le succès commercial est entravé par un déficit de confiance réglementaire, spécifiquement concernant les affirmations de brevets non vérifiées et une transparence insuffisante du CNF. Le NPS négatif souligne un écart entre la satisfaction et le plaidoyer. Les recommandations stratégiques incluent l'amélioration des marqueurs de conformité visibles, la simplification des divulgations d'allergènes et l'exploitation des canaux B2B pour valider les affirmations techniques, convertissant ainsi les utilisateurs passifs en ambassadeurs de marque dans le paysage réglementaire strict du Canada."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
